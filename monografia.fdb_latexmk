@@ -1,14 +1,14 @@
 # Fdb version 4
-["bibtex monografia"] 0 "monografia.aux" "monografia.bbl" "monografia" 1795913894.16448 -1
+["bibtex monografia"] 0 "monografia.aux" "monografia.bbl" "monografia" 1795974719.81812 -1
   "./biblio.bib" 1786313589.75713 654 7434d96fcd44fe64176691410f4d0667 ""
   "/usr/share/texlive/texmf-dist/bibtex/bst/base/alpha.bst" 1292289607 23907 a5f93555796fb564b924339521f10a7c ""
-  "monografia.aux" 1795913893.67233 821 bc55ae89aabb98628ab8efb8f57d17fe "pdflatex"
-  "schoenflies/schoenflies.aux" 1795913893.66733 2298 a5d25dc39e31843c881c6401e40ab592 "pdflatex"
+  "monografia.aux" 1795974719.30319 821 af655ee60c8e1ece605a26561d7eb34c "pdflatex"
+  "schoenflies/schoenflies.aux" 1795974719.29719 2298 9bc8cb2663d7082dcd21362210f18efe "pdflatex"
   (generated)
   "monografia.bbl"
   "monografia.blg"
   (rewritten before read)
-["pdflatex"] 1795913892.03 "/home/franco/mica/monografia/monografia.tex" "monografia.pdf" "monografia" 1795913894.16486 0
+["pdflatex"] 1795974717.77785 "/home/franco/mica/monografia/monografia.tex" "monografia.pdf" "monografia" 1795974719.81846 0
   "/etc/texmf/web2c/texmf.cnf" 1750372886.16401 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/home/franco/mica/monografia/monografia.tex" 1795907355.84105 3557 22c3ed4a33f4e082827aef842e41f242 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -235,12 +235,12 @@
   "img mono/schoenflies/colapsar celular.jpg" 1795155914 211614 4983a9af43adb71bfe59f8d6160dbe32 ""
   "img mono/schoenflies/es celular.jpg" 1795155914 434324 8a140c7cebbb8e91401ea1203acfcf58 ""
   "img mono/schoenflies/remate final.jpg" 1795155914 237139 e9d7722870167e11a66b4f6a54b39af4 ""
-  "monografia.aux" 1795913893.67233 821 bc55ae89aabb98628ab8efb8f57d17fe "pdflatex"
-  "monografia.bbl" 1795912303.519 207 457914403e6fe5084be04f6c7550eec7 "bibtex monografia"
-  "monografia.out" 1795913893.67633 274 d9168648e15ae002f8e822eca9b443e5 "pdflatex"
+  "monografia.aux" 1795974719.30319 821 af655ee60c8e1ece605a26561d7eb34c "pdflatex"
+  "monografia.bbl" 1795969039.57857 207 457914403e6fe5084be04f6c7550eec7 "bibtex monografia"
+  "monografia.out" 1795974719.30519 274 d9168648e15ae002f8e822eca9b443e5 "pdflatex"
   "monografia.tex" 1795907355.84105 3557 22c3ed4a33f4e082827aef842e41f242 ""
-  "schoenflies/schoenflies.aux" 1795913893.66733 2298 a5d25dc39e31843c881c6401e40ab592 "pdflatex"
-  "schoenflies/schoenflies.tex" 1795913891.62126 40106 eddf8d095a8f8776d772e5a2e4e8ed4f ""
+  "schoenflies/schoenflies.aux" 1795974719.29719 2298 9bc8cb2663d7082dcd21362210f18efe "pdflatex"
+  "schoenflies/schoenflies.tex" 1795974717.3041 40750 033d25cbc743b7cd3ca97122c97cd89c ""
   (generated)
   "monografia.aux"
   "monografia.log"
