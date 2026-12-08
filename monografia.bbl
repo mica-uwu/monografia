@@ -1,8 +1,14 @@
-\begin{thebibliography}{Bro60}
+\begin{thebibliography}{Nar85}
 
 \bibitem[Bro60]{mbsch}
 Morton Brown.
 \newblock A proof of the generalized {Schoenflies} theorem.
 \newblock {\em Bull. Am. Math. Soc.}, 66:74--76, 1960.
+
+\bibitem[Nar85]{narasimhan1985analysis}
+R.~Narasimhan.
+\newblock {\em Analysis on real and complex manifolds. (3rd printing)},
+  volume~35 of {\em North-Holland Math. Libr.}
+\newblock Elsevier (North-Holland), Amsterdam, 1985.
 
 \end{thebibliography}

@@ -1,15 +1,15 @@
 # Fdb version 4
-["bibtex monografia"] 1796119717.64467 "monografia.aux" "monografia.bbl" "monografia" 1796120737.44764 0
-  "./biblio.bib" 1794195561 679 7434d96fcd44fe64176691410f4d0667 ""
+["bibtex monografia"] 0 "monografia.aux" "monografia.bbl" "monografia" 1796548359.40294 -1
+  "./biblio.bib" 1796519887 1156 5d992cf7cb763a38c105f712cc3898a0 ""
   "C:/Users/cumpc/AppData/Local/Programs/MiKTeX/bibtex/bst/bibtex/alpha.bst" 1291864736 23907 a5f93555796fb564b924339521f10a7c ""
-  "monografia.aux" 1796120736 859 67f387354dec7f97d71eff53d8ddfe4b "pdflatex"
-  "schoenflies/schoenflies.aux" 1796120736 2298 7efb9b06d759bfb3289e5e2a3c05645f "pdflatex"
+  "monografia.aux" 1796548358 911 67d558e018f088a8c9b06993efea1fbd "pdflatex"
+  "schoenflies/schoenflies.aux" 1796548358 2332 dd3780bef958f879a14c6d8b42f2af28 "pdflatex"
   (generated)
   "monografia.bbl"
   "monografia.blg"
   (rewritten before read)
-["pdflatex"] 1796120734.46572 "e:/owo/monografia/monografia.tex" "monografia.pdf" "monografia" 1796120737.4493 0
-  "C:/Users/cumpc/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1796002357 81086 6fddea6b023469843de28035c851ec71 ""
+["pdflatex"] 1796548356.27911 "e:/owo/monografia/monografia.tex" "monografia.pdf" "monografia" 1796548359.40426 0
+  "C:/Users/cumpc/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1796204268 82684 3a87f55ef758bc5fe6abfed9a40cca26 ""
   "C:/Users/cumpc/AppData/Local/MiKTeX/fonts/tfm/public/stmaryrd/stmary10.tfm" 1785541574 848 f478e0761563bbc369eca609a1741348 ""
   "C:/Users/cumpc/AppData/Local/MiKTeX/fonts/tfm/public/stmaryrd/stmary5.tfm" 1785541573 848 e1bc58a31b9ed9c3729ffea165acfaac ""
   "C:/Users/cumpc/AppData/Local/MiKTeX/fonts/tfm/public/stmaryrd/stmary6.tfm" 1785541572 848 068dd119e13b75777e62821af7d4f2a6 ""
@@ -231,16 +231,16 @@
   "C:/Users/cumpc/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1729265222 55384 b454dec21c2d9f45ec0b793f0995b992 ""
   "C:/Users/cumpc/AppData/Local/Programs/MiKTeX/tex/latex/xkeyval/xkeyval.sty" 1656236919 4937 4ce600ce9bd4ec84d0250eb6892fcf4f ""
   "cmat-monografia.cls" 1794195561 3051 2d4c3bd389d707f779416f56c6240530 ""
-  "e:/owo/monografia/monografia.tex" 1796119703 3724 22c3ed4a33f4e082827aef842e41f242 ""
+  "e:/owo/monografia/monografia.tex" 1796519397 3724 22c3ed4a33f4e082827aef842e41f242 ""
   "img mono/schoenflies/colapsar celular.jpg" 1796002320 211614 4983a9af43adb71bfe59f8d6160dbe32 ""
   "img mono/schoenflies/es celular.jpg" 1796002320 434324 0ce5ba718e7dc5e9a805a286da20256d ""
   "img mono/schoenflies/remate final.jpg" 1796002320 237139 a746b26f3945928df0ac47f05f02fe4e ""
-  "monografia.aux" 1796120736 859 67f387354dec7f97d71eff53d8ddfe4b "pdflatex"
-  "monografia.bbl" 1796119718 215 457914403e6fe5084be04f6c7550eec7 "bibtex monografia"
-  "monografia.out" 1796120736 274 d9168648e15ae002f8e822eca9b443e5 "pdflatex"
-  "monografia.tex" 1796119703 3724 22c3ed4a33f4e082827aef842e41f242 ""
-  "schoenflies/schoenflies.aux" 1796120736 2298 7efb9b06d759bfb3289e5e2a3c05645f "pdflatex"
-  "schoenflies/schoenflies.tex" 1796120733 42701 c7102f3cda0646c0d95cf82cbdc8ba8a ""
+  "monografia.aux" 1796548358 911 67d558e018f088a8c9b06993efea1fbd "pdflatex"
+  "monografia.bbl" 1796519888 449 96c9ebccaff68f2f7deab0c5164ccc80 "bibtex monografia"
+  "monografia.out" 1796548358 274 d9168648e15ae002f8e822eca9b443e5 "pdflatex"
+  "monografia.tex" 1796519397 3724 22c3ed4a33f4e082827aef842e41f242 ""
+  "schoenflies/schoenflies.aux" 1796548358 2332 dd3780bef958f879a14c6d8b42f2af28 "pdflatex"
+  "schoenflies/schoenflies.tex" 1796548355 46874 ad5e0f54ec6425bd281cadb61e876aa7 ""
   (generated)
   "monografia.aux"
   "monografia.log"

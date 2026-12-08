@@ -23,7 +23,7 @@
     \item Llamamos ``$n$-variedad con borde'' a un espacio Hausdorff donde todo punto tiene un entorno homeomorfo a $\int(\D^n)$ o al medio espacio $\mathbb{H}^n$. Nos referiremos a las variedades como ``variedad con borde'' aunque el borde sea vacío, es decir, aunque no existan puntos con entornos homeomorfos a $\mathbb{H}^n$.
 \end{itemize}
 
-En esta sección vamos a centrarnos en dar hipótesis suficientes para asegurar que dada una esfera $\s^{n-1}$ encajada en $\s^n$, las clausuras de sus dominios complementarios sean homeomorfas a $\D^n$. Veremos que es suficiente pedir que el dominio del encaje se extienda a $\s^{n-1}\times [-1,1]$, identificando $\s^{n-1}\times\{0\}$ con el dominio original $\s^{n-1}$. Este resultado es conocido como el \textbf{Teorema Generalizado de Schoenflies}, y en esta sección nos vamos a enfocar en la prueba dada originalmente por Morton Brown en \cite{mbsch}. El objetivo de la sección es probar el siguiente resultado:%\comm{agregar cita al paper} 
+En esta sección vamos a centrarnos en dar hipótesis suficientes para asegurar que un encaje $f\colon\s^{n-1}\to\s^n$ cumpla que las clausuras de las componentes conexas de $\s^n-f(\s^{n-1}$) son homeomorfas a $\D^n$. Veremos que para esto es suficiente pedir que el encaje $f$ se extienda a un nuevo encaje $f\colon\s^{n-1}\times [-1,1]\to\s^n$, identificando $\s^{n-1}\times\{0\}$ con el dominio original $\s^{n-1}$. Este resultado es conocido como el \textbf{Teorema Generalizado de Schoenflies}, y en esta sección nos vamos a enfocar en la prueba dada originalmente por Morton Brown en \cite{mbsch}. El objetivo de la sección es probar el siguiente resultado:%\comm{agregar cita al paper} 
 
 \begin{teo*}\label{teo schoenflies}
     Sea $f\colon\s^{n-1}\times [-1,1]\to\s^n$ un encaje. Entonces, la clausura de cada componente de $f\left(\s^{n-1}\times \{0\}\right)^c$ es homeomorfa a $\D^n$.
@@ -395,17 +395,39 @@ Dada una función $f:Y\to Z$, llamamos \textbf{fibra no trivial} a los subconjun
 \end{proof}
 
 \begin{obs}
-¿Qué pasa cuando aumentamos la regularidad? El resultado que obtuvimos es para funciones de clase $C^0$, sin embargo, si en las hipótesis tomamos un encaje $f\colon\s^{n-1}\to\s^n$ de clase $C^r$ con $r\geq 1$, la existencia de un campo normal unitario $N$ nos permite definir un mapa $F\colon \im(f)\times\R\to\R^n$ dado por $$F(x,t)=x+tN(x)$$ El diferencial de $F$ es un mapa lineal $$dF_{(x_0,\,t_0)}\colon T_{(x_0,\,t_0)}(\s^{n-1}\times\R)\to \R^n$$ que podemos calcular explícitamente para un par $(u,v)\in T_{(x_0,\,t_0)}(\s^{n-1}\times\R)$ tomando curvas suaves $\alpha, \beta\colon\R\to \s^{n-1}\times\R$ que cumplan
-\begin{itemize}
-\item $\alpha(0)=x_0$,\quad $\alpha'(0)=u$ 
-\item $\beta(0)=t_0$, \quad $\beta'(0)=v$
-\end{itemize}
-Si componemos $F$ con las curvas y derivamos respecto a $t\in\R$, obtenemos \begin{align*}
-dF_{(x_0,t_0)}(u,v)=&F\Big(\alpha(t),\beta(t)\Big)'=\Big(\alpha(t)+\beta(t)N\big(\alpha(t)\big)\Big)'\\
-=& \alpha'(t)+\beta'(t)N\big(\alpha(t)\big)+\beta(t) dN_{\alpha(t)}\big(\alpha'(t)\big)\\
-=& u+vN(x_0)+t_0dN_{x_0}(u)
-\end{align*} 
+¿Qué pasa cuando aumentamos la regularidad? El resultado que obtuvimos es para funciones de clase $C^0$, sin embargo, si en las hipótesis tomamos el encaje $f\colon\s^{n-1}\to\s^n$ de clase $C^r$ con $r\geq 1$, la existencia de un campo normal unitario $N$ nos va a permitir extender nuestro encaje a $\s^{n-1}\times [-1,1]$. Para esto vamos a elegir un punto $p\in\s^{n}-f(\s^{n-1})$ e identificar $\s^n - \{p\}$ con $\R^n$. Luego vamos a definir un mapa $F\colon \s^{n-1}\times\R\to\R^n$ dado por $$F(x,t)=f(x)+tN(x)$$ El diferencial de $F$ es un mapa lineal $$dF_{(x,\,t)}\colon T_{(x,\,t)}(\s^{n-1}\times\R)\to \R^n$$ que en $t=0$ toma el valor de $$dF_{(x,0)}(v,s)=df_x(v)+sN(x)$$ como $df_x(v)$ es un vector en $T_{f(x)}f(\s^{n-1})$ y el campo normal $N$ es ortogonal a $Tf(\s^{n-1})$, entonces $dF_{(x,0)}$ es inyectivo. Como la dimensión del espacio de llegada es igual a la dimensión del dominio, obtenemos que $dF_{(x,0)}$ es invertible. Con eso $F$ está en las hipótesis del teorema de la función inversa, enunciado a continuación, cuya prueba puede encontrarse en \cite[Theorem~2.2.10, p.~65]{narasimhan1985analysis}.
 
+\begin{teo*}[Función inversa]
+    Sea $F\colon M\to N$ una función $C^r$ entre variedades suaves tal que $dF_p$ es invertible en un punto $p\in M$. Entonces, existen entornos $U_p$ de $p$ y $V_p$ de $F(p)$ tales que $F|_{U_p}\colon U_p\to V_p$ es un difeomorfismo $C^r$.
+\end{teo*}
+
+Aplicando el teorema a cada punto $(x,0)$, obtenemos $\{U_x\}_{x\in\s^{n-1}}$ un cubrimiento de $\s^{n-1}\times\{0\}$ por abiertos de $\s^{n-1}\times\R$ tales que $F|_{U_x}\colon U_x\to F(U_x)$ es un difeo $C^r$. Estos abiertos van a ser de la forma $U_{x_i}=\hat{U}_{x_i}\times(-\varepsilon_{x_i},\varepsilon_{x_i})$ con $\hat{U}_{x_i}$ un abierto de $\s^{n-1}$ que contiene a $x_i$ y $\varepsilon_{x_i} > 0$. Por la compacidad de $\s^{n-1}$ tenemos un subcubrimiento finito $\{U_{x_1},\dots,U_{x_k}\}$. 
+
+En general, no va a cumplirse que $F|_{\s^{n-1}\times (-\overline{\varepsilon}, \overline{\varepsilon})}$ sea inyectiva con $\overline{\varepsilon}=\min\{\varepsilon_{x_1},\dots,\varepsilon_{x_k}\}$ (ver figura \ref{collar}). Sin embargo, podemos probar que va a existir algún $\varepsilon$ más chico tal que la restricción de $F$ a $\s^{n-1}\times [-\varepsilon,\varepsilon]$ si es inyectiva. Supongamos por absurdo que no existe tal $\varepsilon$, es decir, para todo $t\in \N$ tenemos un par de puntos $x_t, y_t\in\s^{n-1}$ tales que $F(x_t,\frac{1}{t})=F(y_t,\frac{1}{t})$. En ese caso, por compacidad de $\s^{n-1}\times\s^{n-1}$, tenemos subsucesiones convergentes $x_{t_k}\to \overline{x}$, $y_{t_k}\to \overline{y}$, que por continuidad de $F$ en el límite cumplen $F(\overline{x},0)=F(\overline{y},0)$. Esto es absurdo porque $F|_{\s^{n-1}\times\{0\}}=f$, que es inyectiva. 
+
+Con eso obtuvimos que $F$ es inyectiva en un entorno $\s^{n-1}\times[-\varepsilon,\varepsilon]$, y como era un difeo local, concluimos que $F\colon\s^{n-1}\times[-\varepsilon,\varepsilon]\to\R^n$ es un encaje. Precomponiendo con $[-\varepsilon,\varepsilon]\simeq [-1,1]$ y componiendo con $\R^n\simeq \s^n-\{p\}$, obtenemos el encaje $F\colon\s^{n-1}\times[-1,1]\to\s^n$ que buscamos.
+
+% Para simplificar, vamos a tomar los abiertos $U_x$ de la forma $\hat{U}_x\times(-\varepsilon_x,\varepsilon_x)$, con $\hat{U}_x$ un abierto de $\s^{n-1}$ y $\varepsilon_x > 0$. Podemos hacerlo porque el producto de abiertos de esta manera nos da una base de la toplogía de $\s^{n-1}\times\R$, por lo tanto a menos de achicar un poco los abiertos originales tenemos el cubrimiento buscado. 
+
+% Continuando con el argumento, por la compacidad de $\s^{n-1}$ tenemos un subcubrimiento finito $\{U_{x_1},\dots,U_{x_k}\}$. Podemos escribir estos abiertos como $U_{x_i}=\hat{U}_{x_i}\times(-\varepsilon_{x_i},\varepsilon_{x_i})$ con $\hat{U}_{x_i}$ un abierto de $\s^{n-1}$ que contiene a $x_i$ y $\varepsilon_{x_i} > 0$. En general, no va a cumplirse que $F|_{\s^{n-1}\times (-\varepsilon, \varepsilon)}$ sea inyectiva con $\overline{\varepsilon}=\min\{\varepsilon_{x_1},\dots,\varepsilon_{x_k}\}$ (ver figura \ref{collar}). Sin embargo, va a existir un 
+
+% Veamos que la restricción de $F$ a $\s^{n-1}\times [-\varepsilon,\varepsilon]$ es inyectiva.
+
+
+%Tomando $0<\varepsilon<\min\{\varepsilon_{x_1},\dots,\varepsilon_{x_k}\}$, tenemos que $F$ es localmente un difeomorfismo $C^r$ en $\s^{n-1}\times [-\varepsilon,\varepsilon]$.
+
+% que podemos calcular explícitamente para un par $(v,s)\in T_{(x_0,\,t_0)}(\s^{n-1}\times\R)$ tomando curvas suaves $\alpha, \beta\colon\R\to \s^{n-1}\times\R$ que cumplan
+% \begin{itemize}
+% \item $\alpha(0)=x_0$,\quad $\alpha'(0)=u$ 
+% \item $\beta(0)=t_0$, \quad $\beta'(0)=v$
+% \end{itemize}
+% Si componemos $F$ con las curvas y derivamos respecto a $t\in\R$, obtenemos \begin{align*}
+% dF_{(x_0,t_0)}(u,v)=&F\Big(\alpha(t),\beta(t)\Big)'=\Big(\alpha(t)+\beta(t)N\big(\alpha(t)\big)\Big)'\\
+% =& \alpha'(t)+\beta'(t)N\big(\alpha(t)\big)+\beta(t) dN_{\alpha(t)}\big(\alpha'(t)\big)\\
+% =& u+vN(x_0)+t_0dN_{x_0}(u)
+% \end{align*} 
+
+% En $(x_0,0)$, este diferencial vale $dF_{(x_0,0)}(u,v)=u+vN(x_0)$. Como $u\in T_{x_0}\s^{n-1}$ y $v\in $
 % Si calculamos el diferencial de $F$ para un punto $(x,0)$, 
 
 % El diferencial de $F$ es el mapa lineal $DF_{(x,\,t)}\colon T_{(x,\,t)}(\s^{n-1}\times\R)\to \R^n$ dado por $$DF_{(x,\,t)}(v,r)=v+rN(x)$$
