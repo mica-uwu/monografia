@@ -1,7 +1,7 @@
 # Fdb version 4
-["pdflatex"] 1796902607.72771 "/home/franco/mica/monografia/trieste/AbstractTemplate.tex" "AbstractTemplate.pdf" "AbstractTemplate" 1796902609.02992 0
+["pdflatex"] 1796904425.79721 "/home/franco/mica/monografia/trieste/AbstractTemplate.tex" "AbstractTemplate.pdf" "AbstractTemplate" 1796904427.18628 0
   "/etc/texmf/web2c/texmf.cnf" 1750372886.16401 475 c0e671620eb5563b2130f56340a5fde8 ""
-  "/home/franco/mica/monografia/trieste/AbstractTemplate.tex" 1796902606.11529 8188 b499ab660feae572da62d77a16d01c17 ""
+  "/home/franco/mica/monografia/trieste/AbstractTemplate.tex" 1796904425.39678 8281 463548a35233be1432c7c9528b7a7d03 ""
   "/usr/share/texlive/texmf-dist/fonts/enc/dvips/base/8r.enc" 1165713224 4850 80dc9bab7f31fb78a000ccfed0e27cab ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/adobe/times/ptmb7t.tfm" 1136768653 2172 fd0c924230362ff848a33632ed45dc23 ""
@@ -204,9 +204,9 @@
   "/usr/share/texmf/web2c/texmf.cnf" 1707919699 40399 f2c302f7d2af602abb742093540a5834 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1750372914.21437 5472669 54eaf61a88b6b7896ebd0dac973cb29c ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1750373079 8213374 e7a10f1b94c6acd790344a7d3d751678 ""
-  "AbstractTemplate.aux" 1796902608.88439 781 d863801c4512ab47796263e656d0ad77 "pdflatex"
-  "AbstractTemplate.out" 1796902608.74938 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "AbstractTemplate.tex" 1796902606.11529 8188 b499ab660feae572da62d77a16d01c17 ""
+  "AbstractTemplate.aux" 1796904426.98883 781 d863801c4512ab47796263e656d0ad77 "pdflatex"
+  "AbstractTemplate.out" 1796904426.82183 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "AbstractTemplate.tex" 1796904425.39678 8281 463548a35233be1432c7c9528b7a7d03 ""
   (generated)
   "AbstractTemplate.aux"
   "AbstractTemplate.log"
